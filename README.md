@@ -4,7 +4,7 @@
 
 Gw bikin tool AI buat video iklan & reels, gw pakai sendiri, terus gw bagiin cara pakainya. Gak perlu bisa ngoding, cukup bisa copy-paste.
 
-- 🎬 Demo & tutorial di IG **[@capt.ads](https://instagram.com/capt.ads)**. Personal di **[@captfarhan](https://instagram.com/captfarhan)**
+- 🎬 Demo & tutorial di IG **[@capt.ads](https://instagram.com/capt.ads)**. Personal di **[@captfarhan_](https://instagram.com/captfarhan_)**
 - ✍️ Study case iklan di **[Substack](https://callmecaptainfarhan.substack.com)**, kadang soal startup, VC & PE juga
 - 🔬 Lagi ngulik: motion reels pakai Claude Code, voiceover AI bahasa Indonesia
 
