@@ -12,5 +12,7 @@ Marketing engineer di [kampanye.ai](https://kampanye.ai). Kerjaan gw muter di **
 | [ad-metrics-checklist](https://github.com/captfarhan/ad-metrics-checklist) | Urutan baca metrik iklan + kapan boleh matiin |
 | [substack-thumbnail-template](https://github.com/captfarhan/substack-thumbnail-template) | Template thumbnail Substack, tinggal ganti teks |
 | [reel-motion-voiceover](https://github.com/captfarhan/reel-motion-voiceover) | Reel 9:16 dari HTML + voiceover AI per frasa |
+| [paid-ads-playbook](https://github.com/captfarhan/paid-ads-playbook) | Playbook tes kreatif TikTok & Meta Ads, plus versi agent skill |
+| [ai-microdrama-playbook](https://github.com/captfarhan/ai-microdrama-playbook) | Playbook bikin AI micro-drama: cerita, budget, distribusi |
 
 Semua gratis. Kalau kepakai, kasih ⭐ atau mention gw di IG.
