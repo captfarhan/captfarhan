@@ -2,7 +2,7 @@
 
 Marketing engineer di [kampanye.ai](https://kampanye.ai). Kerjaan gw muter di **paid ads & creative**: bikin kreatif, baca angkanya, ulang lagi.
 
-- ✍️ Nulis study case iklan di **[Substack](https://callmecaptainfarhan.substack.com)**
+- ✍️ Nulis perjalanan gw + newsletter soal study case iklan, startup, VC, PE, dan investment banking di **[Substack](https://callmecaptainfarhan.substack.com)**
 - 🎬 Bikin konten startup & VC di IG **[@capt.ads](https://instagram.com/capt.ads)**, personal di **[@captfarhan](https://instagram.com/captfarhan)**
 - 🔬 Lagi ngulik: AI micro-drama, motion reel dari HTML, dan voiceover AI bahasa Indonesia
 
